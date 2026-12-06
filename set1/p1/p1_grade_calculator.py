@@ -1,4 +1,3 @@
-
 # p1_grade_calculator.py
 
 # Function 1: Accept student's grades
