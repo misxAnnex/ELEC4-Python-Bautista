@@ -128,11 +128,7 @@ python Set2/p8/p8_inheritance.py
 
 **Screenshot:**
 
-The uploaded Set 2 ZIP does not currently contain a P8 screenshot. Add your P8 program output image to `Set2/p8/screenshots/`, then add its exact filename here using this format:
-
-```markdown
 ![P8 program output](Set2/p8/screenshots/P8-Output.png)
-```
 
 ---
 
