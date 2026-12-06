@@ -43,7 +43,7 @@ This activity demonstrates how functions can be organized in a separate Python m
 python set1/p2/p2_main.py
 ```
 
-![P2 output](set1/p2/screenshots/P2-output.png)
+![P2 output](set1/p2/screenshots/P2-Output.png)
 
 ### P3: Student Record Manager
 A simple student record program that allows users to add, remove, search, and display student names while preventing duplicate entries.
@@ -131,7 +131,7 @@ python set2/p8/p8_inheritance.py
 The uploaded Set 2 ZIP does not currently contain a P8 screenshot. Add your P8 program output image to `set2/p8/screenshots/`, then add its exact filename here using this format:
 
 ```markdown
-![P8 program output](set2/p8/screenshots/your-exact-filename.png)
+![P8 program output](set2/p8/screenshots/P8-Output.png)
 ```
 
 ---
