@@ -1,0 +1,6 @@
+2026-001|Maria Santos|BSIT-IV-A|91.50
+2026-002|John Reyes|BSIT-IV-A|88.00
+2026-003|Angela Cruz|BSIT-IV-B|94.25
+2026-004|Mark Dela Cruz|BSIT-IV-A|86.75
+2026-005|Sofia Garcia|BSIT-IV-A|90.00
+2026-006|Marites De Guzman|BSIT-IV-A|92.65
