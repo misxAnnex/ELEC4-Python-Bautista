@@ -73,7 +73,7 @@ python set1/p4/p4_exceptions.py
 ## Set 2
 
 ### P5: File System
-This activity demonstrates managing student records using file operations, including adding, displaying, searching, updating, and reopening saved records.
+This activity demonstrates file handling for student records, including adding, displaying, searching, updating, and reopening saved records.
 
 **Run:**
 ```bash
@@ -89,7 +89,7 @@ python set2/p5/p5_file_system.py
 ![P5 reopen records](set2/p5/screenshots/P5-reopen-records.png)
 
 ### P6: Recursion
-This activity demonstrates recursive functions for calculating factorials, generating Fibonacci numbers, finding the sum of numbers, and searching for an item.
+This activity demonstrates recursive functions for factorial, Fibonacci numbers, summation, and searching.
 
 **Run:**
 ```bash
@@ -128,7 +128,11 @@ python set2/p8/p8_inheritance.py
 
 **Screenshot:**
 
-Add your P8 program output screenshot to `set2/p8/screenshots/` and reference its exact filename here. The uploaded Set 2 ZIP did not contain a P8 screenshot, so an image link has not been added yet.
+The uploaded Set 2 ZIP does not currently contain a P8 screenshot. Add your P8 program output image to `set2/p8/screenshots/`, then add its exact filename here using this format:
+
+```markdown
+![P8 program output](set2/p8/screenshots/your-exact-filename.png)
+```
 
 ---
 
