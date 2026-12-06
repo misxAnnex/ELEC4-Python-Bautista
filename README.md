@@ -16,10 +16,10 @@ This repository contains my laboratory activities for ELEC 4 – Python Programm
 | P2 | Custom Module `student_utils` imported into a main program | [set1/p2](set1/p2/) |
 | P3 | Student Record Manager (lists and sets) | [set1/p3](set1/p3/) |
 | P4 | Safe Menu Program (exception handling) | [set1/p4](set1/p4/) |
-| P5 | File System | [set2/p5](set2/p5/) |
-| P6 | Recursion | [set2/p6](set2/p6/) |
-| P7 | Classes and Encapsulation | [set2/p7](set2/p7/) |
-| P8 | Inheritance and Polymorphism | [set2/p8](set2/p8/) |
+| P5 | File System | [Set2/p5](Set2/p5/) |
+| P6 | Recursion | [Set2/p6](Set2/p6/) |
+| P7 | Classes and Encapsulation | [Set2/p7](Set2/p7/) |
+| P8 | Inheritance and Polymorphism | [Set2/p8](Set2/p8/) |
 
 ---
 
@@ -43,7 +43,7 @@ This activity demonstrates how functions can be organized in a separate Python m
 python set1/p2/p2_main.py
 ```
 
-![P2 output](set1/p2/screenshots/P2-Output.png)
+![P2 output](set1/p2/screenshots/P2-output.png)
 
 ### P3: Student Record Manager
 A simple student record program that allows users to add, remove, search, and display student names while preventing duplicate entries.
@@ -77,61 +77,61 @@ This activity demonstrates file handling for student records, including adding, 
 
 **Run:**
 ```bash
-python set2/p5/p5_file_system.py
+python Set2/p5/p5_file_system.py
 ```
 
 **Screenshots:**
 
-![P5 add student](set2/p5/screenshots/P5-add-student.png)
-![P5 display student](set2/p5/screenshots/P5-display-student.png)
-![P5 search student](set2/p5/screenshots/P5-search-student.png)
-![P5 update student](set2/p5/screenshots/P5-update-student.png)
-![P5 reopen records](set2/p5/screenshots/P5-reopen-records.png)
+![P5 add student](Set2/p5/screenshots/P5-add-student.png)
+![P5 display student](Set2/p5/screenshots/P5-display-student.png)
+![P5 search student](Set2/p5/screenshots/P5-search-student.png)
+![P5 update student](Set2/p5/screenshots/P5-update-student.png)
+![P5 reopen records](Set2/p5/screenshots/P5-reopen-records.png)
 
 ### P6: Recursion
 This activity demonstrates recursive functions for factorial, Fibonacci numbers, summation, and searching.
 
 **Run:**
 ```bash
-python set2/p6/p6_recursion.py
+python Set2/p6/p6_recursion.py
 ```
 
 **Screenshots:**
 
-![P6 factorial](set2/p6/screenshots/P6_01_Factorial.png)
-![P6 Fibonacci](set2/p6/screenshots/P6_02_Fibonacci.png)
-![P6 sum of numbers](set2/p6/screenshots/P6_03_Sum_Numbers.png)
-![P6 search](set2/p6/screenshots/P6_04_Search.png)
+![P6 factorial](Set2/p6/screenshots/P6_01_Factorial.png)
+![P6 Fibonacci](Set2/p6/screenshots/P6_02_Fibonacci.png)
+![P6 sum of numbers](Set2/p6/screenshots/P6_03_Sum_Numbers.png)
+![P6 search](Set2/p6/screenshots/P6_04_Search.png)
 
 ### P7: Classes and Encapsulation
 This activity demonstrates object-oriented programming using classes for students, subjects, and sections, including encapsulation and grade validation.
 
 **Run:**
 ```bash
-python set2/p7/p7_classes.py
+python Set2/p7/p7_classes.py
 ```
 
 **Screenshots:**
 
-![P7 students](set2/p7/screenshots/P7_01_Students.png)
-![P7 update student and grade](set2/p7/screenshots/P7_02_Update_Student_and_Grade.png)
-![P7 invalid grade](set2/p7/screenshots/P7_03_Invalid_Grade.png)
-![P7 final records](set2/p7/screenshots/P7_04_Final_Records.png)
+![P7 students](Set2/p7/screenshots/P7_01_Students.png)
+![P7 update student and grade](Set2/p7/screenshots/P7_02_Update_Student_and_Grade.png)
+![P7 invalid grade](Set2/p7/screenshots/P7_03_Invalid_Grade.png)
+![P7 final records](Set2/p7/screenshots/P7_04_Final_Records.png)
 
 ### P8: Inheritance and Polymorphism
 This activity demonstrates inheritance using a parent `Person` class and child `Student` and `Teacher` classes, method overriding, `super()`, and polymorphism.
 
 **Run:**
 ```bash
-python set2/p8/p8_inheritance.py
+python Set2/p8/p8_inheritance.py
 ```
 
 **Screenshot:**
 
-The uploaded Set 2 ZIP does not currently contain a P8 screenshot. Add your P8 program output image to `set2/p8/screenshots/`, then add its exact filename here using this format:
+The uploaded Set 2 ZIP does not currently contain a P8 screenshot. Add your P8 program output image to `Set2/p8/screenshots/`, then add its exact filename here using this format:
 
 ```markdown
-![P8 program output](set2/p8/screenshots/P8-Output.png)
+![P8 program output](Set2/p8/screenshots/P8-Output.png)
 ```
 
 ---
